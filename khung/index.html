@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phim giấy</title>
+<link rel="icon" href="data:,">
+<style>
+  @font-face { font-family: "Be Vietnam Pro Black"; src: url(./fonts/BeVietnamPro-Black.ttf); font-weight: 900; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #c9b27e; }
+  canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+</style>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js", "papercraft/": "./" } }</script>
+</head>
+<body>
+<script type="module">
+  await document.fonts.load('900 40px "Be Vietnam Pro Black"', 'ẮẰẶỐỘỮĐ');   // chữ trên biển được in một lần lúc dựng
+  await import('./scene.js');
+</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+vieneu==3.8.7
+tokenizers==0.23.3
+faster-whisper==1.2.1
+librosa==1.0.1
+soundfile==0.14.0
+playwright
+pillow
+numpy
